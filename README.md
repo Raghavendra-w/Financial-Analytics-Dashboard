@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Financial Analytics Dashboard
 
 ## 📌 Project Overview
@@ -160,3 +161,7 @@ Financial_Analytics_Dashboard
 ### Executive Summary Dashboard
 
 (Add
+=======
+# Financial-Analytics-Dashboard
+Financial Analytics Dashboard project featuring data cleaning, SQL analysis, Python EDA, data visualization, and interactive Power BI dashboards.
+>>>>>>> 6e01a0ab653d609e3ccb0777015729e11a9a9ce2
