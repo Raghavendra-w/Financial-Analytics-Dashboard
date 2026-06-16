@@ -165,3 +165,42 @@ Financial_Analytics_Dashboard
 # Financial-Analytics-Dashboard
 Financial Analytics Dashboard project featuring data cleaning, SQL analysis, Python EDA, data visualization, and interactive Power BI dashboards.
 >>>>>>> 6e01a0ab653d609e3ccb0777015729e11a9a9ce2
+## 📷 Dashboard Screenshots
+
+### Executive Summary Dashboard
+
+![Executive Summary](Screenshots/executive_summary.png)
+
+### Economic Performance Dashboard
+
+![Economic Performance](Screenshots/economic_performance.png)
+
+### Market & Commodity Analysis Dashboard
+
+![Market & Commodity Analysis](Screenshots/market_commodity_analysis.png)
+
+### Consumer & Business Insights Dashboard
+
+![Consumer & Business Insights](Screenshots/consumer_business_insights.png)
+
+### Python Visualizations
+
+#### GDP Growth Trend
+
+![GDP Growth Trend](Screenshots/gdp_growth_trend.png)
+
+#### Inflation Trend
+
+![Inflation Trend](Screenshots/inflation_trend.png)
+
+#### Consumer Spending Trend
+
+![Consumer Spending Trend](Screenshots/consumer_spending_trend.png)
+
+#### Gold Price Trend
+
+![Gold Price Trend](Screenshots/gold_price_trend.png)
+
+#### Correlation Heatmap
+
+![Correlation Heatmap](Screenshots/correlation_heatmap.png)
